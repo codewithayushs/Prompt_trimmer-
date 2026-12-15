@@ -103,6 +103,4 @@ Run `npm i dotenv`, add `require('dotenv').config();` as the first line of `serv
 - Real token counts from the API.
 - Side-by-side diff view of what changed.
 
-## License
 
-Add a license of your choice (for example MIT) before sharing publicly.
